@@ -21,6 +21,6 @@ A day in Seongnam through one woman's eyes: morning coffee delivered by robot, t
 - **AI shots (people, places, vehicles):** one short AI clip per action, same character reference throughout (grey suit, short black hair, same face). Keep the camera fixed or on a slow move; one action per clip.
 - **Map / drone-show / monitor shots:** rebuild in code (HyperFrames / Remotion). The Seongnam outline map, the world-map arcs, the drone-show shapes and the tunnel-scan monitor are all vector/data graphics, not video.
 - **Years, numbers, captions, end card:** composite in the edit, do not generate them.
-- **Audio:** voice + music (no transcription was performed; BPM not measured).
+- **Audio:** voice + music 132.5 BPM (measured; leaning stock library music, to confirm). No transcription was performed (ASR not installed).
 
 See `prompts.md` for the shot-by-shot generation prompts.
