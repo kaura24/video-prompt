@@ -1,0 +1,32 @@
+# video-prompt
+
+Reference videos, torn apart with [rea-video](https://github.com/JuneYaooo/rea-video) and rebuilt as reusable video-generation prompts.
+
+## How it works
+
+1. Share a reference video (Threads link is fine).
+2. Download the video, run `rea-video decompose` on it.
+3. Read the frames, judge each shot: live action / AI video / 3D render / motion graphics / code render.
+4. Write a generation prompt per shot (or per generation unit) in `prompts.md`.
+5. Push. One folder per video.
+
+## Entries
+
+| Folder | Source | Shots | Mix |
+| --- | --- | --- | --- |
+| `changil-intro/` | Threads @changil.k — 중부지방국세청 인트로 영상 (2026-12-05) | 38 | code/template 53%, AI video 34%, 3D render 13% |
+
+## Folder layout
+
+```
+<slug>/
+  README.md     # source, stats, verdict
+  VIDEO.md      # full rea-video breakdown
+  prompts.md    # shot-by-shot generation prompts
+```
+
+## Notes
+
+- Prompts are in English (Veo / Flow / MiniMax style). Korean on-screen text is composited in the edit, not generated.
+- Where the original labels a shot "AI 재현", the prompt rebuilds it as an AI shot. Where it is a map / card / tunnel, rebuild it in code (HyperFrames / Remotion) rather than generating video.
+- No original video files are committed. Only analysis and prompts.
