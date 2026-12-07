@@ -16,6 +16,7 @@ Reference videos, torn apart with [rea-video](https://github.com/JuneYaooo/rea-v
 | --- | --- | --- | --- |
 | `changil-intro/` | Threads @changil.k — 중부지방국세청 인트로 영상 (2026-12-05) | 38 | code/template 53%, AI video 34%, 3D render 13% |
 | `director-kyum-ocean-foundation/` | Threads @director_kyum — 한국해양재단 브랜딩필름 (2026-12-06) | 11 | AI video 95%, code render 5% (Seedance 2.5) |
+| `gnu-das-dept-intro/` | Threads @g.nu.das — 성남시 AI반도체과 소개영상 (2026-12-06) | 63 | AI video 77%, code render 22%, 3D render 1% |
 
 ## Folder layout
 
