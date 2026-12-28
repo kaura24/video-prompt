@@ -21,6 +21,7 @@ Reference videos, torn apart with [rea-video](https://github.com/JuneYaooo/rea-v
 | `ateez-bad/` | YouTube KQ ENTERTAINMENT — ATEEZ 'BAD' Official MV (2026-06-26) | 168 | live action 97%, graphic cards 3% |
 | `changil-gyeonggi-intro/` | Threads @changil.k — 일자리정책 발전 프로그램 강의 인트로 (2026-12-15) | 24 | AI video 92%, code render 8% (end-card AI disclosure) |
 | `wonderstory-jagae-newyear/` | Threads @wonderstory_art — 디지털 자개 아트 2027 새해 축전 (2026-12-20) | 1 | AI illustration animation 100% |
+| [gptaku-slide-agent](gptaku-slide-agent/) | Threads @gptaku_ai — Insane Slide demo (2026-12-28) | 24 | UI demo, slide montage and motion graphics |
 
 ## Folder layout
 
